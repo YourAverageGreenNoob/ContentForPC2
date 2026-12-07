@@ -1,6 +1,6 @@
 #password stuff #br>
 $user = $env:USERNAME #br>
-$pathTesting = Test-Path -Path "C:\Users\$user\Desktop\ProcessManager\modules\BTLCKR" #br>
+$pathTesting = Test-Path -Path "C:\Users\$user\Desktop\ProcessController\modules\BTLCKR" #br>
 Write-Warning -Message "There will be a prompt asking you to do a command. type A because if you dont, the password will always be wrong. On the other hand, if you are already logged in, you can type anything you want. #br>
 -YAGN #br>
 " #br>
@@ -8,10 +8,10 @@ $webstuff = Invoke-WebRequest "https://youraveragegreennoob.github.io/ufjdtgivkl
 $correctpw = $webstuff.ParsedHtml.Body.innertext #br>
 $correct = $false #br>
 if ($pathTesting -eq $false) { #br>
-New-Item -Type Directory -Path "C:\Users\$user\Desktop\ProcessManager\modules" -Name "BTLCKR" #br>
+New-Item -Type Directory -Path "C:\Users\$user\Desktop\ProcessController\modules" -Name "BTLCKR" #br>
 New-Item -Path "C:\Users\$user\Desktop\LockCheck" -Name "BitLocker.txt" -Value "Locked" #br>
 } #br>
-$contentofit = Get-Content -Path "C:\Users\$user\Desktop\ProcessManager\modules\BTLCKR\BitLocker.txt" #br>
+$contentofit = Get-Content -Path "C:\Users\$user\Desktop\ProcessController\modules\BTLCKR\BitLocker.txt" #br>
 if ($contentofit -ne "l;kgdfjb;ljgbnd;gjlfbnl;gfvnjvnknbfgdnvkjfbngjfvkhdngf;jnjkdfndjkjkndgfbjknlgdfnjk") { #br>
 do { #br>
 $pw = Read-Host "Enter password" #br>
@@ -22,7 +22,7 @@ Write-Host "Wrong! try again." #br>
 } #br>
  } until ($correct -eq $true) #br>
  if ($correct -eq $true) { #br>
- Set-Content -Path "C:\Users\$user\Desktop\ProcessManager\modules\BTLCKR\BitLocker.txt" -Value "l;kgdfjb;ljgbnd;gjlfbnl;gfvnjvnknbfgdnvkjfbngjfvkhdngf;jnjkdfndjkjkndgfbjknlgdfnjk" #br>
+ Set-Content -Path "C:\Users\$user\Desktop\ProcessController\modules\BTLCKR\BitLocker.txt" -Value "l;kgdfjb;ljgbnd;gjlfbnl;gfvnjvnknbfgdnvkjfbngjfvkhdngf;jnjkdfndjkjkndgfbjknlgdfnjk" #br>
  } #br>
   #br>
 } #br>
@@ -32,11 +32,11 @@ Write-Host "unlocked!" #br>
  #br>
  #br>
 #made by YAGNATOR #br>
-$pathWithEnv = "C:\Users\$user\Desktop\ProcessManager"  #br>
-$pathWithEnvForYAAI = "C:\Users\$user\Desktop\ProcessManager\modules\YAAI.ps1"  #br>
+$pathWithEnv = "C:\Users\$user\Desktop\ProcessController"  #br>
+$pathWithEnvForYAAI = "C:\Users\$user\Desktop\ProcessController\modules\YAAI.ps1"  #br>
 $pathBooleanFolder = Test-Path -Path "$pathWithEnv"  #br>
 $pathBooleanYAAI = Test-Path -Path "$pathWithEnvForYAAI"  #br>
-$pathWithNotepad = "C:\Users\$user\Desktop\ProcessManager\ReadMe.txt"  #br>
+$pathWithNotepad = "C:\Users\$user\Desktop\ProcessController\ReadMe.txt"  #br>
  #br>
 if (($pathBooleanFolder -eq $false) -or ($pathBooleanYAAI -eq $false)) {  #br>
 Write-Warning "Please verify that everything is in the folder. If not, Redownload the folder from source and extract it again. when extracted, Move the folder in desktop and try again."  #br>
